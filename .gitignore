@@ -1,0 +1,25 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.local
+application-local.yml
+
+# Java / Maven artifacts
+backend/target/
+backend/.mvn/
+
+# Node / React artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Flutter artifacts
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins-dependencies
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
